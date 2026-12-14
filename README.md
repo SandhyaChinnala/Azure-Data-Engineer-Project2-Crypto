@@ -4,6 +4,7 @@
 This is project 2 on azure, related to Crypto analysis
 
 Architecture & Tech Stack:
+
 **Source** : **CoinGecko Public** **REST API** (returns live crypto market metrics that change every minute).
 
 **Ingestion** : Azure Data Factory (REST Linked Service , Dynamic Copy Activity, Azure databricks Job Activities).
